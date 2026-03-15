@@ -1,0 +1,22 @@
+# =============================================
+# MEDIASSIST AI — Render.com Free Deployment
+# Deploy at: https://render.com (Free tier)
+# =============================================
+
+services:
+  - type: web
+    name: mediassist-ai
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free        # Free tier on Render!
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false   # Set manually in Render dashboard
+      - key: SECRET_KEY
+        generateValue: true
+      - key: FLASK_ENV
+        value: production
+      - key: PORT
+        value: 5000
+    healthCheckPath: /api/health
+    autoDeploy: true  # Auto-deploy on git push

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About — MediAssist AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">
+      <div class="brand-icon">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <circle cx="14" cy="14" r="13" stroke="#00C6A7" stroke-width="2"/>
+          <path d="M14 7v14M7 14h14" stroke="#00C6A7" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span class="brand-name">MediAssist <em>AI</em></span>
+    </div>
+    <div class="nav-links">
+      <a href="/" class="nav-link">Chat</a>
+      <a href="/symptoms" class="nav-link">Symptom Checker</a>
+      <a href="/about" class="nav-link active">About</a>
+    </div>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">AI Online</span>
+    </div>
+  </nav>
+
+  <main class="about-layout">
+    <section class="about-hero">
+      <div class="hero-content">
+        <div class="hero-badge">Medical AI Platform</div>
+        <h1>Intelligent Healthcare <em>Information</em> at Your Fingertips</h1>
+        <p>MediAssist AI combines the power of LLaMA 3.3 70B with specialized medical knowledge to provide instant, reliable health information 24/7.</p>
+        <a href="/" class="hero-cta">Start Chatting Free →</a>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-card">
+          <div class="stat-grid">
+            <div class="stat"><span class="stat-num">70B</span><span class="stat-label">Parameters</span></div>
+            <div class="stat"><span class="stat-num">&lt;1s</span><span class="stat-label">Response Time</span></div>
+            <div class="stat"><span class="stat-num">24/7</span><span class="stat-label">Available</span></div>
+            <div class="stat"><span class="stat-num">Free</span><span class="stat-label">To Use</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <h2>What MediAssist AI Can Do</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🔍</div>
+          <h3>Symptom Analysis</h3>
+          <p>Describe your symptoms and receive a comprehensive AI analysis covering possible conditions, severity assessment, and recommended next steps.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💊</div>
+          <h3>Drug Information</h3>
+          <p>Get detailed information about medications including dosages, side effects, contraindications, and drug interactions.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏥</div>
+          <h3>Disease Education</h3>
+          <p>Learn about diseases, conditions, and medical procedures in plain language that's easy to understand.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚨</div>
+          <h3>Emergency Triage</h3>
+          <p>Identify potentially life-threatening symptoms and get immediate guidance on seeking emergency care.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🧘</div>
+          <h3>Wellness Guidance</h3>
+          <p>Receive personalized tips on nutrition, exercise, mental health, sleep, and preventive care.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌍</div>
+          <h3>Multi-language Support</h3>
+          <p>Ask questions in your preferred language and receive accurate medical information in return.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tech-section">
+      <h2>Technology Stack</h2>
+      <div class="tech-stack">
+        <div class="tech-item">
+          <div class="tech-logo groq">⚡</div>
+          <h4>Groq API</h4>
+          <p>Ultra-fast inference with LPU™ hardware for sub-second responses</p>
+        </div>
+        <div class="tech-item">
+          <div class="tech-logo llama">🦙</div>
+          <h4>LLaMA 3.3 70B</h4>
+          <p>Meta's state-of-the-art language model with medical domain expertise</p>
+        </div>
+        <div class="tech-item">
+          <div class="tech-logo flask">🐍</div>
+          <h4>Python Flask</h4>
+          <p>Lightweight, production-grade web framework for the backend API</p>
+        </div>
+        <div class="tech-item">
+          <div class="tech-logo docker">🐳</div>
+          <h4>Docker</h4>
+          <p>Containerized deployment for consistent, scalable performance anywhere</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="disclaimer-section">
+      <div class="disclaimer-card">
+        <h2>⚕️ Medical Disclaimer</h2>
+        <p>MediAssist AI is designed to provide <strong>health information and education only</strong>. It is NOT a substitute for professional medical advice, diagnosis, or treatment.</p>
+        <ul>
+          <li>Always consult a qualified healthcare provider for medical decisions</li>
+          <li>In emergencies, call your local emergency number immediately</li>
+          <li>Do not ignore professional medical advice based on AI responses</li>
+          <li>Medical information changes — verify with current clinical sources</li>
+        </ul>
+        <p class="disclaimer-footer">For medical emergencies in India, call <strong>112</strong> or visit your nearest hospital.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>MediAssist AI © 2024 · Built with Flask & Groq · Deployed with Docker</p>
+    <p>For informational purposes only. Not a substitute for professional medical advice.</p>
+  </footer>
+</body>
+</html>
