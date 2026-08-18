@@ -100,7 +100,7 @@ def chat():
 
         # Call Groq API
         response = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="openai/gpt-oss-120b",
             messages=messages,
             max_tokens=1024,
             temperature=0.7,
@@ -178,7 +178,7 @@ Please provide:
 Be concise and clear."""
 
         response = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="openai/gpt-oss-120b",
             messages=[
                 {"role": "system", "content": MEDICAL_SYSTEM_PROMPT},
                 {"role": "user", "content": prompt},
